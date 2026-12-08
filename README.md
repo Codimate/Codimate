@@ -51,3 +51,18 @@
 
 <hr/>
 
+
+
+---
+
+<h2 align="center">Building Wevox Digital Marketing Agency</h2>
+
+<p align="center">
+  <a href="https://wevoxdigital.com"><strong>Wevox Digital (wevoxdigital.com)</strong></a> is a conversion-focused global studio uniting <strong>Website Development</strong> (React, Next.js, Shopify, WordPress), <strong>Social Media Marketing</strong>, <strong>Branding &amp; Packaging</strong>, and <strong>Performance Marketing</strong> (Meta &amp; Google Ads).
+</p>
+
+### Open-Source SEO, CRO & Attribution Playbooks
+- **[Technical SEO, Core Web Vitals, AEO & GEO Checklist (2026)](https://github.com/Codimate/technical-seo-aeo-geo-checklist)** -> paired with [Wevox Website Development](https://wevoxdigital.com/services/website-development)
+- **[Shopify CRO & Liquid 2.0 Speed Playbook (2026)](https://github.com/Codimate/shopify-cro-speed-playbook)** -> paired with [Wevox Shopify Redesign & CRO](https://wevoxdigital.com/shopify-cro-and-redesign-agency)
+- **[Meta CAPI, GA4 & Google Ads Attribution Checklist (2026)](https://github.com/Codimate/meta-capi-ga4-tracking-checklist)** -> paired with [Wevox Performance Marketing](https://wevoxdigital.com/services/performance-marketing)
+- **[Free 48-Hour Loom Growth & Conversion Audit](https://wevoxdigital.com/free-audit)** | **[Transparent Pricing](https://wevoxdigital.com/pricing)** | **[15 Client Case Studies](https://wevoxdigital.com/work)**
